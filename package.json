@@ -1,0 +1,30 @@
+{
+  "name": "devops-control-center-portfolio",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Modern DevOps infrastructure portfolio built with React, Vite, Tailwind CSS and Framer Motion.",
+  "type": "module",
+  "homepage": "./",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.80.1",
+    "@react-three/fiber": "^8.13.4",
+    "framer-motion": "^11.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^4.11.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "autoprefixer": "^10.4.20",
+    "gh-pages": "^5.0.0",
+    "postcss": "^8.4.40",
+    "tailwindcss": "^3.4.4",
+    "vite": "^5.4.1"
+  }
+}
